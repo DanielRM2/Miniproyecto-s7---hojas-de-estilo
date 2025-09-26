@@ -1,0 +1,20 @@
+@use 'variables' as v;
+.footer {
+  background: v.$color-principal;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+
+  .redes {
+    margin-top: 0.5rem;
+    a {
+      margin: 0 0.5rem;
+      color: white;
+      text-decoration: none;
+
+      &:hover {
+        color: v.$color-secundario;
+      }
+    }
+  }
+}

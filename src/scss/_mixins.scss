@@ -1,0 +1,12 @@
+@mixin responsive($breakpoint) {
+  @if $breakpoint == telefono {
+    @media (max-width: 600px) {
+      @content;
+    }
+  }
+  @if $breakpoint == tablet {
+    @media (max-width: 900px) {
+      @content;
+    }
+  }
+}

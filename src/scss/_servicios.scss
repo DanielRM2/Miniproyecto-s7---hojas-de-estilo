@@ -1,0 +1,39 @@
+@use 'mixins';
+@use 'variables' as v;
+.servicios {
+  text-align: center;
+  padding: 3rem 2rem;
+
+  h2 {
+    font-size: v.$tamano-titulo;
+    margin-bottom: 2rem;
+  }
+
+  .contenedor {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+
+    .tarjeta {
+      background: white;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      flex: 1;
+
+      h3 {
+        font-size: v.$tamano-subtitulo;
+        margin-bottom: 1rem;
+      }
+      p {
+        font-size: v.$tamano-texto;
+      }
+    }
+  }
+
+  @include mixins.responsive(telefono) {
+    .contenedor {
+      flex-direction: column;
+    }
+  }
+}
